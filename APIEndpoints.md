@@ -1,5 +1,5 @@
 # APIEndpoints
-The first file in the C# library. Contains one class with constant and static strings for SteamAPI base URLs, Steam Community base URLs, and other URLs needed for the program operate properly.
+Contains one class with constant and static strings for SteamAPI base URLs, Steam Community base URLs, and other URLs needed for the program operate properly.
 
 That said, you should **never** change the values of these strings, as they provide the main links the program goes to for getting tokens and getting query time.
 
